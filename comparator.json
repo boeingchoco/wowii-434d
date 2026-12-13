@@ -1,0 +1,12 @@
+{
+  "challenge_module": "WOWII434d.Challenge",
+  "solution_module": "WOWII434d.Solution",
+  "theorem_names": [
+    "WrittenOnTheWallII.GraphConjecture434d.conjecture434d"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
